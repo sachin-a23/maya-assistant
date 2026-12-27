@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "12\/27\/2026, 9:44:44 AM",
+  "last_updated": "12\/27\/2026, 9:45:17 AM",
   "markets": [
     "SRIDEVI",
     "TIME BAZAR",
@@ -4106,6 +4106,522 @@
       "marketName": "TIME BAZAR",
       "date": "26-12-2026",
       "result": "366 - 53 - 148",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "01-10-2026",
+      "result": "245 - 14 - 239",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "02-10-2026",
+      "result": "300 - 33 - 599",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "03-10-2026",
+      "result": "300 - 33 - 599",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "04-10-2026",
+      "result": "680 - 40 - 460",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "05-10-2026",
+      "result": "256 - 30 - 488",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "07-10-2026",
+      "result": "130 - 46 - 150",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "09-10-2026",
+      "result": "449 - 78 - 468",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "08-10-2026",
+      "result": "369 - 89 - 270",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "10-10-2026",
+      "result": "270 - 95 - 168",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "11-10-2026",
+      "result": "189 - 84 - 149",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "12-10-2026",
+      "result": "126 - 92 - 228",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "13-10-2026",
+      "result": "478 - 96 - 358",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "14-10-2026",
+      "result": "150 - 60 - 389",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "15-10-2026",
+      "result": "188 - 74 - 680",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "16-10-2026",
+      "result": "136 - 05 - 357",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "17-10-2026",
+      "result": "790 - 60 - 118",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "18-10-2026",
+      "result": "347 - 49 - 234",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "19-10-2026",
+      "result": "259 - 63 - 256",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "20-10-2026",
+      "result": "136 - 05 - 230",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "21-10-2026",
+      "result": "660 - 25 - 799",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "22-10-2026",
+      "result": "567 - 86 - 358",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "23-10-2026",
+      "result": "669 - 18 - 279",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "24-10-2026",
+      "result": "700 - 71 - 335",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "25-10-2026",
+      "result": "457 - 63 - 689",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "26-10-2026",
+      "result": "790 - 60 - 370",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "27-10-2026",
+      "result": "670 - 38 - 125",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "28-10-2026",
+      "result": "339 - 50 - 145",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "29-10-2026",
+      "result": "113 - 57 - 179",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "30-10-2026",
+      "result": "140 - 53 - 111",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "31-10-2026",
+      "result": "368 - 77 - 124",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "01-11-2026",
+      "result": "190 - 01 - 146",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "02-11-2026",
+      "result": "779 - 32 - 345",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "03-11-2026",
+      "result": "239 - 40 - 389",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "04-11-2026",
+      "result": "266 - 41 - 236",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "05-11-2026",
+      "result": "148 - 37 - 188",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "06-11-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "07-11-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "08-11-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "09-11-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "10-11-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "11-11-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "12-11-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "13-11-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "14-11-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "15-11-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "16-11-2026",
+      "result": "799 - 53 - 689",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "17-11-2026",
+      "result": "699 - 41 - 245",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "18-11-2026",
+      "result": "700 - 72 - 480",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "19-11-2026",
+      "result": "466 - 67 - 557",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "20-11-2026",
+      "result": "359 - 77 - 124",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "21-11-2026",
+      "result": "479 - 04 - 356",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "23-11-2026",
+      "result": "160 - 74 - 400",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "22-11-2026",
+      "result": "480 - 26 - 150",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "24-11-2026",
+      "result": "257 - 41 - 146",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "25-11-2026",
+      "result": "156 - 29 - 289",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "26-11-2026",
+      "result": "677 - 08 - 116",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "27-11-2026",
+      "result": "669 - 10 - 235",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "29-11-2026",
+      "result": "357 - 54 - 239",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "30-11-2026",
+      "result": "268 - 65 - 177",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "28-11-2026",
+      "result": "780 - 54 - 356",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "01-12-2026",
+      "result": "466 - 61 - 137",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "02-12-2026",
+      "result": "145 - 00 - 226",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "03-12-2026",
+      "result": "266 - 42 - 156",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "04-12-2026",
+      "result": "299 - 07 - 115",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "05-12-2026",
+      "result": "233 - 87 - 700",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "06-12-2026",
+      "result": "169 - 60 - 136",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "07-12-2026",
+      "result": "450 - 90 - 370",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "08-12-2026",
+      "result": "290 - 19 - 478",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "09-12-2026",
+      "result": "238 - 34 - 239",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "10-12-2026",
+      "result": "479 - 05 - 140",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "11-12-2026",
+      "result": "270 - 95 - 780",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "12-12-2026",
+      "result": "145 - 02 - 138",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "13-12-2026",
+      "result": "127 - 05 - 249",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "16-12-2026",
+      "result": "236 - 13 - 670",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "14-12-2026",
+      "result": "250 - 77 - 340",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "15-12-2026",
+      "result": "230 - 59 - 469",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "17-12-2026",
+      "result": "345 - 23 - 689",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "18-12-2026",
+      "result": "567 - 81 - 137",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "19-12-2026",
+      "result": "280 - 03 - 670",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "20-12-2026",
+      "result": "599 - 38 - 378",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "21-12-2026",
+      "result": "560 - 10 - 235",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "22-12-2026",
+      "result": "188 - 74 - 239",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "23-12-2026",
+      "result": "490 - 30 - 460",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "24-12-2026",
+      "result": "189 - 89 - 360",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "25-12-2026",
+      "result": "144 - 96 - 222",
+      "isHoliday": false
+    },
+    {
+      "marketName": "MADHUR DAY",
+      "date": "26-12-2026",
+      "result": "355 - 38 - 134",
       "isHoliday": false
     }
   ]
