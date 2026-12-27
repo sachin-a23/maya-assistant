@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "12\/27\/2026, 9:47:16 AM",
+  "last_updated": "12\/27\/2026, 9:47:40 AM",
   "markets": [
     "SRIDEVI",
     "TIME BAZAR",
@@ -17,2052 +17,6 @@
     "Kalyan"
   ],
   "records": [
-    {
-      "marketName": "SRIDEVI",
-      "date": "20-01-2026",
-      "result": "158 - 45 - 177",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "21-01-2026",
-      "result": "146 - 11 - 335",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "22-01-2026",
-      "result": "358 - 61 - 137",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "23-01-2026",
-      "result": "259 - 61 - 380",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "24-01-2026",
-      "result": "356 - 43 - 139",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "25-01-2026",
-      "result": "149 - 48 - 170",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "26-01-2026",
-      "result": "*** - ** - ***",
-      "isHoliday": true
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "27-01-2026",
-      "result": "567 - 85 - 249",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "28-01-2026",
-      "result": "490 - 36 - 899",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "29-01-2026",
-      "result": "130 - 43 - 788",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "30-01-2026",
-      "result": "789 - 45 - 357",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "31-01-2026",
-      "result": "126 - 90 - 569",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "01-02-2026",
-      "result": "577 - 96 - 268",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "02-02-2026",
-      "result": "*** - ** - ***",
-      "isHoliday": true
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "03-02-2026",
-      "result": "440 - 88 - 567",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "04-02-2026",
-      "result": "356 - 45 - 140",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "05-02-2026",
-      "result": "349 - 66 - 123",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "06-02-2026",
-      "result": "388 - 90 - 280",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "07-02-2026",
-      "result": "149 - 41 - 489",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "08-02-2026",
-      "result": "134 - 83 - 247",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "09-02-2026",
-      "result": "268 - 63 - 670",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "10-02-2026",
-      "result": "889 - 63 - 157",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "11-02-2026",
-      "result": "380 - 14 - 400",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "12-02-2026",
-      "result": "188 - 73 - 670",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "13-02-2026",
-      "result": "778 - 21 - 155",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "14-02-2026",
-      "result": "688 - 21 - 380",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "15-02-2026",
-      "result": "348 - 58 - 378",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "16-02-2026",
-      "result": "340 - 74 - 455",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "17-02-2026",
-      "result": "668 - 07 - 133",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "18-02-2026",
-      "result": "569 - 09 - 577",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "19-02-2026",
-      "result": "660 - 25 - 690",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "20-02-2026",
-      "result": "478 - 92 - 679",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "21-02-2026",
-      "result": "558 - 87 - 458",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "22-02-2026",
-      "result": "356 - 42 - 129",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "23-02-2026",
-      "result": "359 - 72 - 679",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "24-02-2026",
-      "result": "146 - 13 - 256",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "25-02-2026",
-      "result": "389 - 04 - 680",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "26-02-2026",
-      "result": "258 - 58 - 170",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "27-02-2026",
-      "result": "180 - 99 - 360",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "28-02-2026",
-      "result": "145 - 07 - 160",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "01-03-2026",
-      "result": "230 - 56 - 349",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "02-03-2026",
-      "result": "167 - 49 - 234",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "03-03-2026",
-      "result": "125 - 84 - 770",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "04-03-2026",
-      "result": "*** - ** - ***",
-      "isHoliday": true
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "05-03-2025",
-      "result": "150 - 65 - 168",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "06-03-2025",
-      "result": "380 - 14 - 239",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "07-03-2025",
-      "result": "169 - 62 - 156",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "08-03-2026",
-      "result": "130 - 42 - 246",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "09-03-2026",
-      "result": "457 - 60 - 578",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "10-03-2026",
-      "result": "180 - 90 - 389",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "11-03-2026",
-      "result": "378 - 89 - 126",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "12-03-2026",
-      "result": "138 - 24 - 167",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "13-03-2026",
-      "result": "459 - 88 - 350",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "14-03-2026",
-      "result": "279 - 89 - 450",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "15-03-2026",
-      "result": "150 - 62 - 390",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "16-03-2026",
-      "result": "480 - 23 - 490",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "17-03-2026",
-      "result": "156 - 25 - 267",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "18-03-2026",
-      "result": "348 - 56 - 457",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "19-03-2026",
-      "result": "780 - 59 - 568",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "20-03-2026",
-      "result": "557 - 71 - 489",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "21-03-2026",
-      "result": "578 - 04 - 266",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "22-03-2026",
-      "result": "145 - 09 - 568",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "23-03-2026",
-      "result": "138 - 23 - 445",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "24-03-2026",
-      "result": "118 - 03 - 689",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "25-03-2026",
-      "result": "778 - 21 - 100",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "26-03-2026",
-      "result": "480 - 23 - 490",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "27-03-2026",
-      "result": "170 - 87 - 368",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "28-03-2026",
-      "result": "800 - 86 - 358",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "29-03-2026",
-      "result": "126 - 97 - 890",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "30-03-2026",
-      "result": "558 - 86 - 600",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "31-03-2026",
-      "result": "147 - 20 - 370",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "01-04-2026",
-      "result": "149 - 04 - 145",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "02-04-2026",
-      "result": "289 - 93 - 247",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "03-04-2026",
-      "result": "348 - 54 - 158",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "04-04-2026",
-      "result": "578 - 09 - 117",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "05-04-2026",
-      "result": "113 - 57 - 179",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "06-04-2026",
-      "result": "299 - 03 - 355",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "07-04-2026",
-      "result": "279 - 88 - 260",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "08-04-2026",
-      "result": "158 - 47 - 223",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "09-04-2026",
-      "result": "900 - 91 - 399",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "10-04-2026",
-      "result": "470 - 19 - 225",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "11-04-2026",
-      "result": "238 - 32 - 679",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "12-04-2026",
-      "result": "358 - 67 - 124",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "13-04-2026",
-      "result": "367 - 60 - 479",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "14-04-2026",
-      "result": "790 - 66 - 169",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "15-04-2026",
-      "result": "140 - 55 - 168",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "16-04-2026",
-      "result": "568 - 98 - 567",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "17-04-2026",
-      "result": "256 - 33 - 346",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "18-04-2026",
-      "result": "567 - 81 - 777",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "19-04-2026",
-      "result": "157 - 39 - 126",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "20-04-2026",
-      "result": "178 - 66 - 259",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "21-04-2026",
-      "result": "138 - 21 - 290",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "22-04-2026",
-      "result": "234 - 97 - 188",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "23-04-2026",
-      "result": "490 - 39 - 270",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "24-04-2026",
-      "result": "455 - 41 - 470",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "25-04-2026",
-      "result": "338 - 41 - 560",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "26-04-2026",
-      "result": "458 - 75 - 690",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "27-04-2026",
-      "result": "157 - 37 - 359",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "28-04-2026",
-      "result": "459 - 80 - 244",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "29-04-2026",
-      "result": "224 - 81 - 669",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "30-04-2026",
-      "result": "466 - 65 - 366",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "01-05-2026",
-      "result": "130 - 49 - 234",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "02-05-2026",
-      "result": "248 - 47 - 278",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "03-05-2026",
-      "result": "670 - 37 - 359",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "04-05-2026",
-      "result": "160 - 71 - 335",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "05-05-2026",
-      "result": "255 - 29 - 577",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "06-05-2026",
-      "result": "469 - 94 - 158",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "07-05-2026",
-      "result": "112 - 40 - 488",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "08-05-2026",
-      "result": "177 - 51 - 146",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "09-05-2026",
-      "result": "228 - 21 - 669",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "10-05-2026",
-      "result": "689 - 38 - 468",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "11-05-2026",
-      "result": "247 - 31 - 579",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "12-05-2026",
-      "result": "490 - 35 - 357",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "13-05-2026",
-      "result": "660 - 25 - 177",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "14-05-2026",
-      "result": "300 - 39 - 117",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "15-05-2026",
-      "result": "179 - 70 - 578",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "16-05-2026",
-      "result": "690 - 50 - 190",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "17-05-2026",
-      "result": "340 - 73 - 779",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "18-05-2026",
-      "result": "338 - 40 - 488",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "19-05-2026",
-      "result": "670 - 38 - 369",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "20-05-2026",
-      "result": "355 - 38 - 189",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "21-05-2026",
-      "result": "799 - 55 - 690",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "22-05-2026",
-      "result": "148 - 31 - 155",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "23-05-2026",
-      "result": "880 - 64 - 239",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "24-05-2026",
-      "result": "890 - 78 - 369",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "25-05-2026",
-      "result": "679 - 27 - 449",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "26-05-2026",
-      "result": "567 - 87 - 458",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "27-05-2026",
-      "result": "899 - 68 - 260",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "28-05-2026",
-      "result": "134 - 85 - 456",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "29-05-2026",
-      "result": "367 - 64 - 239",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "30-05-2026",
-      "result": "357 - 56 - 178",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "31-05-2026",
-      "result": "240 - 60 - 280",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "01-06-2026",
-      "result": "124 - 78 - 288",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "02-06-2026",
-      "result": "179 - 70 - 136",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "03-06-2026",
-      "result": "369 - 82 - 660",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "04-06-2026",
-      "result": "244 - 09 - 135",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "05-06-2026",
-      "result": "788 - 32 - 660",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "06-06-2026",
-      "result": "667 - 98 - 558",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "07-06-2026",
-      "result": "236 - 19 - 450",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "08-06-2026",
-      "result": "499 - 25 - 230",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "09-06-2026",
-      "result": "266 - 40 - 569",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "10-06-2026",
-      "result": "688 - 29 - 117",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "11-06-2026",
-      "result": "260 - 81 - 236",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "12-06-2026",
-      "result": "158 - 45 - 159",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "13-06-2026",
-      "result": "249 - 54 - 167",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "14-06-2026",
-      "result": "239 - 42 - 679",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "15-06-2026",
-      "result": "237 - 23 - 689",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "16-06-2026",
-      "result": "479 - 01 - 344",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "17-06-2026",
-      "result": "370 - 02 - 778",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "18-06-2026",
-      "result": "259 - 68 - 990",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "19-06-2026",
-      "result": "114 - 62 - 390",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "20-06-2026",
-      "result": "389 - 07 - 467",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "21-06-2026",
-      "result": "360 - 94 - 590",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "22-06-2026",
-      "result": "168 - 56 - 880",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "23-06-2026",
-      "result": "900 - 94 - 257",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "24-06-2026",
-      "result": "677 - 01 - 399",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "25-06-2026",
-      "result": "348 - 56 - 277",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "26-06-2026",
-      "result": "479 - 02 - 570",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "27-06-2026",
-      "result": "470 - 15 - 348",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "28-06-2026",
-      "result": "245 - 14 - 167",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "29-06-2026",
-      "result": "470 - 18 - 369",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "30-06-2026",
-      "result": "340 - 77 - 250",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "01-07-2026",
-      "result": "368 - 79 - 360",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "02-07-2026",
-      "result": "358 - 66 - 150",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "03-07-2026",
-      "result": "239 - 47 - 458",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "04-07-2026",
-      "result": "690 - 57 - 566",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "05-07-2026",
-      "result": "135 - 90 - 569",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "06-07-2026",
-      "result": "378 - 83 - 157",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "07-07-2026",
-      "result": "179 - 14 - 149",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "08-07-2026",
-      "result": "180 - 99 - 568",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "09-07-2026",
-      "result": "469 - 94 - 356",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "10-07-2026",
-      "result": "117 - 91 - 137",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "11-07-2026",
-      "result": "578 - 05 - 140",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "12-07-2026",
-      "result": "580 - 30 - 127",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "13-07-2026",
-      "result": "700 - 71 - 100",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "14-07-2026",
-      "result": "348 - 56 - 123",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "15-07-2026",
-      "result": "289 - 93 - 689",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "16-07-2026",
-      "result": "235 - 07 - 340",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "17-07-2026",
-      "result": "359 - 74 - 257",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "18-07-2026",
-      "result": "347 - 48 - 260",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "19-07-2026",
-      "result": "268 - 67 - 160",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "20-07-2026",
-      "result": "269 - 76 - 790",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "21-07-2026",
-      "result": "268 - 67 - 223",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "22-07-2026",
-      "result": "668 - 03 - 247",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "23-07-2026",
-      "result": "246 - 22 - 679",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "24-07-2026",
-      "result": "256 - 38 - 558",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "25-07-2026",
-      "result": "135 - 90 - 370",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "26-07-2026",
-      "result": "689 - 33 - 157",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "27-07-2026",
-      "result": "469 - 99 - 667",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "28-07-2026",
-      "result": "140 - 51 - 489",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "29-07-2026",
-      "result": "345 - 27 - 359",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "30-07-2026",
-      "result": "126 - 90 - 488",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "31-07-2026",
-      "result": "157 - 39 - 234",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "01-08-2026",
-      "result": "245 - 16 - 367",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "02-08-2026",
-      "result": "389 - 04 - 130",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "03-08-2026",
-      "result": "557 - 76 - 349",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "04-08-2026",
-      "result": "138 - 29 - 667",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "05-08-2026",
-      "result": "278 - 79 - 478",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "06-08-2026",
-      "result": "157 - 30 - 118",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "07-08-2026",
-      "result": "457 - 66 - 178",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "08-08-2026",
-      "result": "137 - 18 - 477",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "09-08-2026",
-      "result": "249 - 52 - 156",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "10-08-2026",
-      "result": "178 - 61 - 399",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "11-08-2026",
-      "result": "459 - 83 - 166",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "12-08-2026",
-      "result": "589 - 27 - 449",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "13-08-2026",
-      "result": "355 - 32 - 228",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "14-08-2026",
-      "result": "780 - 53 - 238",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "15-08-2026",
-      "result": "*** - ** - ***",
-      "isHoliday": true
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "16-08-2026",
-      "result": "567 - 84 - 590",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "17-08-2026",
-      "result": "466 - 65 - 249",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "18-08-2026",
-      "result": "233 - 87 - 700",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "19-08-2026",
-      "result": "400 - 49 - 360",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "20-08-2026",
-      "result": "380 - 15 - 267",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "21-08-2026",
-      "result": "799 - 50 - 190",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "22-08-2026",
-      "result": "340 - 70 - 127",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "23-08-2026",
-      "result": "458 - 76 - 169",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "24-08-2026",
-      "result": "124 - 73 - 788",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "25-08-2026",
-      "result": "289 - 90 - 569",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "26-08-2026",
-      "result": "448 - 64 - 400",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "27-08-2026",
-      "result": "446 - 46 - 169",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "28-08-2026",
-      "result": "489 - 19 - 225",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "29-08-2026",
-      "result": "577 - 99 - 180",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "30-08-2026",
-      "result": "337 - 37 - 278",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "31-08-2026",
-      "result": "678 - 11 - 137",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "01-09-2026",
-      "result": "570 - 26 - 466",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "02-09-2026",
-      "result": "220 - 44 - 347",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "03-09-2026",
-      "result": "140 - 52 - 499",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "04-09-2026",
-      "result": "169 - 61 - 137",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "05-09-2026",
-      "result": "556 - 64 - 239",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "06-09-2026",
-      "result": "199 - 92 - 390",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "07-09-2026",
-      "result": "269 - 70 - 235",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "08-09-2026",
-      "result": "167 - 41 - 137",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "09-09-2026",
-      "result": "480 - 22 - 246",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "10-09-2026",
-      "result": "589 - 23 - 148",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "11-09-2026",
-      "result": "568 - 98 - 134",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "12-09-2026",
-      "result": "234 - 94 - 257",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "13-09-2026",
-      "result": "225 - 98 - 170",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "14-09-2026",
-      "result": "235 - 08 - 279",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "15-09-2026",
-      "result": "679 - 28 - 125",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "16-09-2026",
-      "result": "556 - 62 - 480",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "17-09-2026",
-      "result": "160 - 76 - 259",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "18-09-2026",
-      "result": "466 - 63 - 157",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "19-09-2026",
-      "result": "560 - 15 - 799",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "20-09-2026",
-      "result": "340 - 79 - 667",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "22-09-2026",
-      "result": "490 - 32 - 237",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "21-09-2026",
-      "result": "469 - 96 - 123",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "23-09-2026",
-      "result": "146 - 19 - 388",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "24-09-2026",
-      "result": "168 - 58 - 260",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "25-09-2026",
-      "result": "458 - 71 - 489",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "26-09-2026",
-      "result": "359 - 70 - 479",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "27-09-2026",
-      "result": "569 - 06 - 178",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "28-09-2026",
-      "result": "370 - 08 - 468",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "29-09-2026",
-      "result": "889 - 59 - 577",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "30-09-2026",
-      "result": "690 - 57 - 467",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "01-10-2026",
-      "result": "390 - 29 - 289",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "02-10-2026",
-      "result": "135 - 97 - 269",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "03-10-2026",
-      "result": "579 - 15 - 366",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "04-10-2026",
-      "result": "239 - 45 - 168",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "05-10-2026",
-      "result": "790 - 61 - 560",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "06-10-2026",
-      "result": "580 - 39 - 135",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "07-10-2026",
-      "result": "134 - 82 - 156",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "08-10-2026",
-      "result": "147 - 22 - 589",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "09-10-2026",
-      "result": "114 - 63 - 355",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "10-10-2026",
-      "result": "778 - 25 - 889",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "11-10-2026",
-      "result": "290 - 12 - 246",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "12-10-2026",
-      "result": "145 - 04 - 356",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "13-10-2026",
-      "result": "240 - 61 - 128",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "14-10-2026",
-      "result": "169 - 65 - 456",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "15-10-2026",
-      "result": "470 - 16 - 268",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "16-10-2026",
-      "result": "360 - 95 - 267",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "17-10-2026",
-      "result": "900 - 97 - 458",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "18-10-2026",
-      "result": "357 - 54 - 167",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "19-10-2026",
-      "result": "378 - 85 - 267",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "20-10-2026",
-      "result": "238 - 39 - 333",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "21-10-2026",
-      "result": "125 - 89 - 478",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "22-10-2026",
-      "result": "678 - 12 - 138",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "23-10-2026",
-      "result": "370 - 06 - 899",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "24-10-2026",
-      "result": "290 - 12 - 345",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "25-10-2026",
-      "result": "570 - 27 - 359",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "26-10-2026",
-      "result": "799 - 55 - 339",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "27-10-2026",
-      "result": "366 - 58 - 350",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "28-10-2026",
-      "result": "168 - 55 - 690",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "29-10-2026",
-      "result": "790 - 60 - 127",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "30-10-2026",
-      "result": "670 - 38 - 260",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "31-10-2026",
-      "result": "678 - 19 - 478",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "01-11-2026",
-      "result": "468 - 86 - 367",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "02-11-2026",
-      "result": "456 - 54 - 590",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "03-11-2026",
-      "result": "468 - 86 - 123",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "04-11-2026",
-      "result": "599 - 31 - 579",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "05-11-2026",
-      "result": "249 - 53 - 157",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "06-11-2026",
-      "result": "168 - 59 - 135",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "07-11-2026",
-      "result": "157 - 39 - 180",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "08-11-2026",
-      "result": "367 - 69 - 289",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "09-11-2026",
-      "result": "277 - 65 - 249",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "10-11-2026",
-      "result": "578 - 07 - 368",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "11-11-2026",
-      "result": "800 - 81 - 137",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "12-11-2026",
-      "result": "566 - 73 - 148",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "13-11-2026",
-      "result": "288 - 82 - 679",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "14-11-2026",
-      "result": "279 - 81 - 236",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "15-11-2026",
-      "result": "699 - 41 - 560",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "16-11-2026",
-      "result": "577 - 99 - 667",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "17-11-2026",
-      "result": "115 - 73 - 229",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "18-11-2026",
-      "result": "479 - 07 - 566",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "19-11-2026",
-      "result": "457 - 61 - 579",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "20-11-2026",
-      "result": "590 - 47 - 566",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "21-11-2026",
-      "result": "170 - 82 - 200",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "22-11-2026",
-      "result": "137 - 14 - 158",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "23-11-2026",
-      "result": "344 - 16 - 178",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "24-11-2026",
-      "result": "288 - 81 - 290",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "25-11-2026",
-      "result": "559 - 94 - 248",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "26-11-2026",
-      "result": "880 - 68 - 369",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "27-11-2026",
-      "result": "170 - 86 - 268",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "28-11-2026",
-      "result": "255 - 27 - 890",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "29-11-2026",
-      "result": "680 - 48 - 279",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "30-11-2026",
-      "result": "459 - 84 - 789",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "01-12-2026",
-      "result": "267 - 57 - 890",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "02-12-2026",
-      "result": "460 - 09 - 180",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "03-12-2026",
-      "result": "136 - 05 - 348",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "04-12-2026",
-      "result": "190 - 02 - 570",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "05-12-2026",
-      "result": "111 - 34 - 158",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "06-12-2026",
-      "result": "560 - 13 - 238",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "07-12-2026",
-      "result": "790 - 64 - 130",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "08-12-2026",
-      "result": "127 - 02 - 156",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "09-12-2026",
-      "result": "290 - 17 - 467",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "10-12-2026",
-      "result": "478 - 96 - 556",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "11-12-2026",
-      "result": "167 - 43 - 157",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "12-12-2026",
-      "result": "136 - 05 - 780",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "13-12-2026",
-      "result": "358 - 65 - 267",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "14-12-2026",
-      "result": "234 - 98 - 189",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "15-12-2026",
-      "result": "379 - 92 - 390",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "16-12-2026",
-      "result": "236 - 18 - 134",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "17-12-2026",
-      "result": "124 - 78 - 378",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "18-12-2026",
-      "result": "680 - 43 - 256",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "19-12-2026",
-      "result": "469 - 93 - 148",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "20-12-2026",
-      "result": "268 - 60 - 190",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "21-12-2026",
-      "result": "118 - 05 - 799",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "22-12-2026",
-      "result": "237 - 26 - 349",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "23-12-2026",
-      "result": "135 - 99 - 126",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "24-12-2026",
-      "result": "167 - 40 - 460",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "25-12-2026",
-      "result": "490 - 37 - 890",
-      "isHoliday": false
-    },
-    {
-      "marketName": "SRIDEVI",
-      "date": "26-12-2026",
-      "result": "669 - 15 - 357",
-      "isHoliday": false
-    },
     {
       "marketName": "TIME BAZAR",
       "date": "20-01-2026",
@@ -9153,6 +7107,2052 @@
       "marketName": "Kalyan",
       "date": "26-12-2026",
       "result": "280 - 04 - 347",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "20-01-2026",
+      "result": "158 - 45 - 177",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "21-01-2026",
+      "result": "146 - 11 - 335",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "22-01-2026",
+      "result": "358 - 61 - 137",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "23-01-2026",
+      "result": "259 - 61 - 380",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "24-01-2026",
+      "result": "356 - 43 - 139",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "25-01-2026",
+      "result": "149 - 48 - 170",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "26-01-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "27-01-2026",
+      "result": "567 - 85 - 249",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "28-01-2026",
+      "result": "490 - 36 - 899",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "29-01-2026",
+      "result": "130 - 43 - 788",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "30-01-2026",
+      "result": "789 - 45 - 357",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "31-01-2026",
+      "result": "126 - 90 - 569",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "01-02-2026",
+      "result": "577 - 96 - 268",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "02-02-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "03-02-2026",
+      "result": "440 - 88 - 567",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "04-02-2026",
+      "result": "356 - 45 - 140",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "05-02-2026",
+      "result": "349 - 66 - 123",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "06-02-2026",
+      "result": "388 - 90 - 280",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "07-02-2026",
+      "result": "149 - 41 - 489",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "08-02-2026",
+      "result": "134 - 83 - 247",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "09-02-2026",
+      "result": "268 - 63 - 670",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "10-02-2026",
+      "result": "889 - 63 - 157",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "11-02-2026",
+      "result": "380 - 14 - 400",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "12-02-2026",
+      "result": "188 - 73 - 670",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "13-02-2026",
+      "result": "778 - 21 - 155",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "14-02-2026",
+      "result": "688 - 21 - 380",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "15-02-2026",
+      "result": "348 - 58 - 378",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "16-02-2026",
+      "result": "340 - 74 - 455",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "17-02-2026",
+      "result": "668 - 07 - 133",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "18-02-2026",
+      "result": "569 - 09 - 577",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "19-02-2026",
+      "result": "660 - 25 - 690",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "20-02-2026",
+      "result": "478 - 92 - 679",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "21-02-2026",
+      "result": "558 - 87 - 458",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "22-02-2026",
+      "result": "356 - 42 - 129",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "23-02-2026",
+      "result": "359 - 72 - 679",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "24-02-2026",
+      "result": "146 - 13 - 256",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "25-02-2026",
+      "result": "389 - 04 - 680",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "26-02-2026",
+      "result": "258 - 58 - 170",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "27-02-2026",
+      "result": "180 - 99 - 360",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "28-02-2026",
+      "result": "145 - 07 - 160",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "01-03-2026",
+      "result": "230 - 56 - 349",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "02-03-2026",
+      "result": "167 - 49 - 234",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "03-03-2026",
+      "result": "125 - 84 - 770",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "04-03-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "05-03-2025",
+      "result": "150 - 65 - 168",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "06-03-2025",
+      "result": "380 - 14 - 239",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "07-03-2025",
+      "result": "169 - 62 - 156",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "08-03-2026",
+      "result": "130 - 42 - 246",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "09-03-2026",
+      "result": "457 - 60 - 578",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "10-03-2026",
+      "result": "180 - 90 - 389",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "11-03-2026",
+      "result": "378 - 89 - 126",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "12-03-2026",
+      "result": "138 - 24 - 167",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "13-03-2026",
+      "result": "459 - 88 - 350",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "14-03-2026",
+      "result": "279 - 89 - 450",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "15-03-2026",
+      "result": "150 - 62 - 390",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "16-03-2026",
+      "result": "480 - 23 - 490",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "17-03-2026",
+      "result": "156 - 25 - 267",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "18-03-2026",
+      "result": "348 - 56 - 457",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "19-03-2026",
+      "result": "780 - 59 - 568",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "20-03-2026",
+      "result": "557 - 71 - 489",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "21-03-2026",
+      "result": "578 - 04 - 266",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "22-03-2026",
+      "result": "145 - 09 - 568",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "23-03-2026",
+      "result": "138 - 23 - 445",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "24-03-2026",
+      "result": "118 - 03 - 689",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "25-03-2026",
+      "result": "778 - 21 - 100",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "26-03-2026",
+      "result": "480 - 23 - 490",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "27-03-2026",
+      "result": "170 - 87 - 368",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "28-03-2026",
+      "result": "800 - 86 - 358",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "29-03-2026",
+      "result": "126 - 97 - 890",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "30-03-2026",
+      "result": "558 - 86 - 600",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "31-03-2026",
+      "result": "147 - 20 - 370",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "01-04-2026",
+      "result": "149 - 04 - 145",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "02-04-2026",
+      "result": "289 - 93 - 247",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "03-04-2026",
+      "result": "348 - 54 - 158",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "04-04-2026",
+      "result": "578 - 09 - 117",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "05-04-2026",
+      "result": "113 - 57 - 179",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "06-04-2026",
+      "result": "299 - 03 - 355",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "07-04-2026",
+      "result": "279 - 88 - 260",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "08-04-2026",
+      "result": "158 - 47 - 223",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "09-04-2026",
+      "result": "900 - 91 - 399",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "10-04-2026",
+      "result": "470 - 19 - 225",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "11-04-2026",
+      "result": "238 - 32 - 679",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "12-04-2026",
+      "result": "358 - 67 - 124",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "13-04-2026",
+      "result": "367 - 60 - 479",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "14-04-2026",
+      "result": "790 - 66 - 169",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "15-04-2026",
+      "result": "140 - 55 - 168",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "16-04-2026",
+      "result": "568 - 98 - 567",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "17-04-2026",
+      "result": "256 - 33 - 346",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "18-04-2026",
+      "result": "567 - 81 - 777",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "19-04-2026",
+      "result": "157 - 39 - 126",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "20-04-2026",
+      "result": "178 - 66 - 259",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "21-04-2026",
+      "result": "138 - 21 - 290",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "22-04-2026",
+      "result": "234 - 97 - 188",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "23-04-2026",
+      "result": "490 - 39 - 270",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "24-04-2026",
+      "result": "455 - 41 - 470",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "25-04-2026",
+      "result": "338 - 41 - 560",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "26-04-2026",
+      "result": "458 - 75 - 690",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "27-04-2026",
+      "result": "157 - 37 - 359",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "28-04-2026",
+      "result": "459 - 80 - 244",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "29-04-2026",
+      "result": "224 - 81 - 669",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "30-04-2026",
+      "result": "466 - 65 - 366",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "01-05-2026",
+      "result": "130 - 49 - 234",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "02-05-2026",
+      "result": "248 - 47 - 278",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "03-05-2026",
+      "result": "670 - 37 - 359",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "04-05-2026",
+      "result": "160 - 71 - 335",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "05-05-2026",
+      "result": "255 - 29 - 577",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "06-05-2026",
+      "result": "469 - 94 - 158",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "07-05-2026",
+      "result": "112 - 40 - 488",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "08-05-2026",
+      "result": "177 - 51 - 146",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "09-05-2026",
+      "result": "228 - 21 - 669",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "10-05-2026",
+      "result": "689 - 38 - 468",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "11-05-2026",
+      "result": "247 - 31 - 579",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "12-05-2026",
+      "result": "490 - 35 - 357",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "13-05-2026",
+      "result": "660 - 25 - 177",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "14-05-2026",
+      "result": "300 - 39 - 117",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "15-05-2026",
+      "result": "179 - 70 - 578",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "16-05-2026",
+      "result": "690 - 50 - 190",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "17-05-2026",
+      "result": "340 - 73 - 779",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "18-05-2026",
+      "result": "338 - 40 - 488",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "19-05-2026",
+      "result": "670 - 38 - 369",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "20-05-2026",
+      "result": "355 - 38 - 189",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "21-05-2026",
+      "result": "799 - 55 - 690",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "22-05-2026",
+      "result": "148 - 31 - 155",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "23-05-2026",
+      "result": "880 - 64 - 239",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "24-05-2026",
+      "result": "890 - 78 - 369",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "25-05-2026",
+      "result": "679 - 27 - 449",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "26-05-2026",
+      "result": "567 - 87 - 458",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "27-05-2026",
+      "result": "899 - 68 - 260",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "28-05-2026",
+      "result": "134 - 85 - 456",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "29-05-2026",
+      "result": "367 - 64 - 239",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "30-05-2026",
+      "result": "357 - 56 - 178",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "31-05-2026",
+      "result": "240 - 60 - 280",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "01-06-2026",
+      "result": "124 - 78 - 288",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "02-06-2026",
+      "result": "179 - 70 - 136",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "03-06-2026",
+      "result": "369 - 82 - 660",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "04-06-2026",
+      "result": "244 - 09 - 135",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "05-06-2026",
+      "result": "788 - 32 - 660",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "06-06-2026",
+      "result": "667 - 98 - 558",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "07-06-2026",
+      "result": "236 - 19 - 450",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "08-06-2026",
+      "result": "499 - 25 - 230",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "09-06-2026",
+      "result": "266 - 40 - 569",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "10-06-2026",
+      "result": "688 - 29 - 117",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "11-06-2026",
+      "result": "260 - 81 - 236",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "12-06-2026",
+      "result": "158 - 45 - 159",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "13-06-2026",
+      "result": "249 - 54 - 167",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "14-06-2026",
+      "result": "239 - 42 - 679",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "15-06-2026",
+      "result": "237 - 23 - 689",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "16-06-2026",
+      "result": "479 - 01 - 344",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "17-06-2026",
+      "result": "370 - 02 - 778",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "18-06-2026",
+      "result": "259 - 68 - 990",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "19-06-2026",
+      "result": "114 - 62 - 390",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "20-06-2026",
+      "result": "389 - 07 - 467",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "21-06-2026",
+      "result": "360 - 94 - 590",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "22-06-2026",
+      "result": "168 - 56 - 880",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "23-06-2026",
+      "result": "900 - 94 - 257",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "24-06-2026",
+      "result": "677 - 01 - 399",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "25-06-2026",
+      "result": "348 - 56 - 277",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "26-06-2026",
+      "result": "479 - 02 - 570",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "27-06-2026",
+      "result": "470 - 15 - 348",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "28-06-2026",
+      "result": "245 - 14 - 167",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "29-06-2026",
+      "result": "470 - 18 - 369",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "30-06-2026",
+      "result": "340 - 77 - 250",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "01-07-2026",
+      "result": "368 - 79 - 360",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "02-07-2026",
+      "result": "358 - 66 - 150",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "03-07-2026",
+      "result": "239 - 47 - 458",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "04-07-2026",
+      "result": "690 - 57 - 566",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "05-07-2026",
+      "result": "135 - 90 - 569",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "06-07-2026",
+      "result": "378 - 83 - 157",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "07-07-2026",
+      "result": "179 - 14 - 149",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "08-07-2026",
+      "result": "180 - 99 - 568",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "09-07-2026",
+      "result": "469 - 94 - 356",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "10-07-2026",
+      "result": "117 - 91 - 137",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "11-07-2026",
+      "result": "578 - 05 - 140",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "12-07-2026",
+      "result": "580 - 30 - 127",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "13-07-2026",
+      "result": "700 - 71 - 100",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "14-07-2026",
+      "result": "348 - 56 - 123",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "15-07-2026",
+      "result": "289 - 93 - 689",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "16-07-2026",
+      "result": "235 - 07 - 340",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "17-07-2026",
+      "result": "359 - 74 - 257",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "18-07-2026",
+      "result": "347 - 48 - 260",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "19-07-2026",
+      "result": "268 - 67 - 160",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "20-07-2026",
+      "result": "269 - 76 - 790",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "21-07-2026",
+      "result": "268 - 67 - 223",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "22-07-2026",
+      "result": "668 - 03 - 247",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "23-07-2026",
+      "result": "246 - 22 - 679",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "24-07-2026",
+      "result": "256 - 38 - 558",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "25-07-2026",
+      "result": "135 - 90 - 370",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "26-07-2026",
+      "result": "689 - 33 - 157",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "27-07-2026",
+      "result": "469 - 99 - 667",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "28-07-2026",
+      "result": "140 - 51 - 489",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "29-07-2026",
+      "result": "345 - 27 - 359",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "30-07-2026",
+      "result": "126 - 90 - 488",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "31-07-2026",
+      "result": "157 - 39 - 234",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "01-08-2026",
+      "result": "245 - 16 - 367",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "02-08-2026",
+      "result": "389 - 04 - 130",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "03-08-2026",
+      "result": "557 - 76 - 349",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "04-08-2026",
+      "result": "138 - 29 - 667",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "05-08-2026",
+      "result": "278 - 79 - 478",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "06-08-2026",
+      "result": "157 - 30 - 118",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "07-08-2026",
+      "result": "457 - 66 - 178",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "08-08-2026",
+      "result": "137 - 18 - 477",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "09-08-2026",
+      "result": "249 - 52 - 156",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "10-08-2026",
+      "result": "178 - 61 - 399",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "11-08-2026",
+      "result": "459 - 83 - 166",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "12-08-2026",
+      "result": "589 - 27 - 449",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "13-08-2026",
+      "result": "355 - 32 - 228",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "14-08-2026",
+      "result": "780 - 53 - 238",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "15-08-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "16-08-2026",
+      "result": "567 - 84 - 590",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "17-08-2026",
+      "result": "466 - 65 - 249",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "18-08-2026",
+      "result": "233 - 87 - 700",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "19-08-2026",
+      "result": "400 - 49 - 360",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "20-08-2026",
+      "result": "380 - 15 - 267",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "21-08-2026",
+      "result": "799 - 50 - 190",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "22-08-2026",
+      "result": "340 - 70 - 127",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "23-08-2026",
+      "result": "458 - 76 - 169",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "24-08-2026",
+      "result": "124 - 73 - 788",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "25-08-2026",
+      "result": "289 - 90 - 569",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "26-08-2026",
+      "result": "448 - 64 - 400",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "27-08-2026",
+      "result": "446 - 46 - 169",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "28-08-2026",
+      "result": "489 - 19 - 225",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "29-08-2026",
+      "result": "577 - 99 - 180",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "30-08-2026",
+      "result": "337 - 37 - 278",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "31-08-2026",
+      "result": "678 - 11 - 137",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "01-09-2026",
+      "result": "570 - 26 - 466",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "02-09-2026",
+      "result": "220 - 44 - 347",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "03-09-2026",
+      "result": "140 - 52 - 499",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "04-09-2026",
+      "result": "169 - 61 - 137",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "05-09-2026",
+      "result": "556 - 64 - 239",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "06-09-2026",
+      "result": "199 - 92 - 390",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "07-09-2026",
+      "result": "269 - 70 - 235",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "08-09-2026",
+      "result": "167 - 41 - 137",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "09-09-2026",
+      "result": "480 - 22 - 246",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "10-09-2026",
+      "result": "589 - 23 - 148",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "11-09-2026",
+      "result": "568 - 98 - 134",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "12-09-2026",
+      "result": "234 - 94 - 257",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "13-09-2026",
+      "result": "225 - 98 - 170",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "14-09-2026",
+      "result": "235 - 08 - 279",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "15-09-2026",
+      "result": "679 - 28 - 125",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "16-09-2026",
+      "result": "556 - 62 - 480",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "17-09-2026",
+      "result": "160 - 76 - 259",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "18-09-2026",
+      "result": "466 - 63 - 157",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "19-09-2026",
+      "result": "560 - 15 - 799",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "20-09-2026",
+      "result": "340 - 79 - 667",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "22-09-2026",
+      "result": "490 - 32 - 237",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "21-09-2026",
+      "result": "469 - 96 - 123",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "23-09-2026",
+      "result": "146 - 19 - 388",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "24-09-2026",
+      "result": "168 - 58 - 260",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "25-09-2026",
+      "result": "458 - 71 - 489",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "26-09-2026",
+      "result": "359 - 70 - 479",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "27-09-2026",
+      "result": "569 - 06 - 178",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "28-09-2026",
+      "result": "370 - 08 - 468",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "29-09-2026",
+      "result": "889 - 59 - 577",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "30-09-2026",
+      "result": "690 - 57 - 467",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "01-10-2026",
+      "result": "390 - 29 - 289",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "02-10-2026",
+      "result": "135 - 97 - 269",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "03-10-2026",
+      "result": "579 - 15 - 366",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "04-10-2026",
+      "result": "239 - 45 - 168",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "05-10-2026",
+      "result": "790 - 61 - 560",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "06-10-2026",
+      "result": "580 - 39 - 135",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "07-10-2026",
+      "result": "134 - 82 - 156",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "08-10-2026",
+      "result": "147 - 22 - 589",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "09-10-2026",
+      "result": "114 - 63 - 355",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "10-10-2026",
+      "result": "778 - 25 - 889",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "11-10-2026",
+      "result": "290 - 12 - 246",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "12-10-2026",
+      "result": "145 - 04 - 356",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "13-10-2026",
+      "result": "240 - 61 - 128",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "14-10-2026",
+      "result": "169 - 65 - 456",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "15-10-2026",
+      "result": "470 - 16 - 268",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "16-10-2026",
+      "result": "360 - 95 - 267",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "17-10-2026",
+      "result": "900 - 97 - 458",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "18-10-2026",
+      "result": "357 - 54 - 167",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "19-10-2026",
+      "result": "378 - 85 - 267",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "20-10-2026",
+      "result": "238 - 39 - 333",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "21-10-2026",
+      "result": "125 - 89 - 478",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "22-10-2026",
+      "result": "678 - 12 - 138",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "23-10-2026",
+      "result": "370 - 06 - 899",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "24-10-2026",
+      "result": "290 - 12 - 345",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "25-10-2026",
+      "result": "570 - 27 - 359",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "26-10-2026",
+      "result": "799 - 55 - 339",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "27-10-2026",
+      "result": "366 - 58 - 350",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "28-10-2026",
+      "result": "168 - 55 - 690",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "29-10-2026",
+      "result": "790 - 60 - 127",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "30-10-2026",
+      "result": "670 - 38 - 260",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "31-10-2026",
+      "result": "678 - 19 - 478",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "01-11-2026",
+      "result": "468 - 86 - 367",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "02-11-2026",
+      "result": "456 - 54 - 590",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "03-11-2026",
+      "result": "468 - 86 - 123",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "04-11-2026",
+      "result": "599 - 31 - 579",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "05-11-2026",
+      "result": "249 - 53 - 157",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "06-11-2026",
+      "result": "168 - 59 - 135",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "07-11-2026",
+      "result": "157 - 39 - 180",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "08-11-2026",
+      "result": "367 - 69 - 289",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "09-11-2026",
+      "result": "277 - 65 - 249",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "10-11-2026",
+      "result": "578 - 07 - 368",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "11-11-2026",
+      "result": "800 - 81 - 137",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "12-11-2026",
+      "result": "566 - 73 - 148",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "13-11-2026",
+      "result": "288 - 82 - 679",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "14-11-2026",
+      "result": "279 - 81 - 236",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "15-11-2026",
+      "result": "699 - 41 - 560",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "16-11-2026",
+      "result": "577 - 99 - 667",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "17-11-2026",
+      "result": "115 - 73 - 229",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "18-11-2026",
+      "result": "479 - 07 - 566",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "19-11-2026",
+      "result": "457 - 61 - 579",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "20-11-2026",
+      "result": "590 - 47 - 566",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "21-11-2026",
+      "result": "170 - 82 - 200",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "22-11-2026",
+      "result": "137 - 14 - 158",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "23-11-2026",
+      "result": "344 - 16 - 178",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "24-11-2026",
+      "result": "288 - 81 - 290",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "25-11-2026",
+      "result": "559 - 94 - 248",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "26-11-2026",
+      "result": "880 - 68 - 369",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "27-11-2026",
+      "result": "170 - 86 - 268",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "28-11-2026",
+      "result": "255 - 27 - 890",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "29-11-2026",
+      "result": "680 - 48 - 279",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "30-11-2026",
+      "result": "459 - 84 - 789",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "01-12-2026",
+      "result": "267 - 57 - 890",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "02-12-2026",
+      "result": "460 - 09 - 180",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "03-12-2026",
+      "result": "136 - 05 - 348",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "04-12-2026",
+      "result": "190 - 02 - 570",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "05-12-2026",
+      "result": "111 - 34 - 158",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "06-12-2026",
+      "result": "560 - 13 - 238",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "07-12-2026",
+      "result": "790 - 64 - 130",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "08-12-2026",
+      "result": "127 - 02 - 156",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "09-12-2026",
+      "result": "290 - 17 - 467",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "10-12-2026",
+      "result": "478 - 96 - 556",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "11-12-2026",
+      "result": "167 - 43 - 157",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "12-12-2026",
+      "result": "136 - 05 - 780",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "13-12-2026",
+      "result": "358 - 65 - 267",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "14-12-2026",
+      "result": "234 - 98 - 189",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "15-12-2026",
+      "result": "379 - 92 - 390",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "16-12-2026",
+      "result": "236 - 18 - 134",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "17-12-2026",
+      "result": "124 - 78 - 378",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "18-12-2026",
+      "result": "680 - 43 - 256",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "19-12-2026",
+      "result": "469 - 93 - 148",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "20-12-2026",
+      "result": "268 - 60 - 190",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "21-12-2026",
+      "result": "118 - 05 - 799",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "22-12-2026",
+      "result": "237 - 26 - 349",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "23-12-2026",
+      "result": "135 - 99 - 126",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "24-12-2026",
+      "result": "167 - 40 - 460",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "25-12-2026",
+      "result": "490 - 37 - 890",
+      "isHoliday": false
+    },
+    {
+      "marketName": "SRIDEVI",
+      "date": "26-12-2026",
+      "result": "669 - 15 - 357",
       "isHoliday": false
     }
   ]
