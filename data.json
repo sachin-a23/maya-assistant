@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "12\/27\/2026, 9:45:59 AM",
+  "last_updated": "12\/27\/2026, 9:46:35 AM",
   "markets": [
     "SRIDEVI",
     "TIME BAZAR",
@@ -6662,6 +6662,450 @@
       "marketName": "MILAN DAY",
       "date": "26-12-2026",
       "result": "470 - 19 - 577",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "05-10-2026",
+      "result": "170 - 83 - 256",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "06-10-2026",
+      "result": "112 - 45 - 168",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "08-10-2026",
+      "result": "689 - 32 - 345",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "09-10-2026",
+      "result": "550 - 07 - 340",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "10-10-2026",
+      "result": "128 - 10 - 460",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "11-10-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "12-10-2026",
+      "result": "560 - 11 - 137",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "13-10-2026",
+      "result": "177 - 57 - 278",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "14-10-2026",
+      "result": "160 - 73 - 788",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "15-10-2026",
+      "result": "229 - 30 - 460",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "16-10-2026",
+      "result": "789 - 49 - 126",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "17-10-2026",
+      "result": "147 - 23 - 139",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "18-10-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "19-10-2026",
+      "result": "357 - 56 - 466",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "20-10-2026",
+      "result": "490 - 31 - 380",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "21-10-2026",
+      "result": "478 - 94 - 356",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "22-10-2026",
+      "result": "250 - 78 - 350",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "23-10-2026",
+      "result": "368 - 76 - 367",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "24-10-2026",
+      "result": "448 - 63 - 670",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "25-10-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "26-10-2026",
+      "result": "560 - 18 - 567",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "27-10-2026",
+      "result": "468 - 87 - 377",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "28-10-2026",
+      "result": "569 - 00 - 136",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "29-10-2026",
+      "result": "133 - 75 - 780",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "30-10-2026",
+      "result": "158 - 40 - 488",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "31-10-2026",
+      "result": "578 - 07 - 359",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "01-11-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "02-11-2026",
+      "result": "290 - 16 - 790",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "03-11-2026",
+      "result": "240 - 64 - 680",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "12-11-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "13-11-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "14-11-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "15-11-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "16-11-2026",
+      "result": "289 - 90 - 479",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "17-11-2026",
+      "result": "129 - 23 - 157",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "18-11-2026",
+      "result": "355 - 30 - 280",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "19-11-2026",
+      "result": "260 - 84 - 789",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "20-11-2026",
+      "result": "350 - 83 - 300",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "21-11-2026",
+      "result": "259 - 68 - 468",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "22-11-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "23-11-2026",
+      "result": "243 - 93 - 599",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "24-11-2026",
+      "result": "330 - 62 - 246",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "25-11-2026",
+      "result": "567 - 85 - 267",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "26-11-2026",
+      "result": "337 - 31 - 146",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "27-11-2026",
+      "result": "248 - 40 - 334",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "28-11-2026",
+      "result": "380 - 15 - 140",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "29-11-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "30-11-2026",
+      "result": "189 - 83 - 256",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "01-12-2026",
+      "result": "170 - 82 - 589",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "02-12-2026",
+      "result": "237 - 23 - 238",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "03-12-2026",
+      "result": "200 - 29 - 117",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "04-12-2026",
+      "result": "356 - 40 - 370",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "05-12-2026",
+      "result": "226 - 04 - 248",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "06-12-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "07-12-2026",
+      "result": "360 - 90 - 190",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "08-12-2026",
+      "result": "458 - 72 - 570",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "09-12-2026",
+      "result": "460 - 05 - 267",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "10-12-2026",
+      "result": "670 - 35 - 690",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "11-12-2026",
+      "result": "139 - 38 - 134",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "12-12-2026",
+      "result": "668 - 02 - 480",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "13-12-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "14-12-2026",
+      "result": "579 - 17 - 359",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "15-12-2026",
+      "result": "113 - 52 - 138",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "16-12-2026",
+      "result": "136 - 03 - 670",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "17-12-2026",
+      "result": "339 - 56 - 457",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "18-12-2026",
+      "result": "127 - 01 - 155",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "19-12-2026",
+      "result": "156 - 26 - 123",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "20-12-2026",
+      "result": "*** - ** - ***",
+      "isHoliday": true
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "21-12-2026",
+      "result": "359 - 78 - 116",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "22-12-2026",
+      "result": "248 - 40 - 235",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "23-12-2026",
+      "result": "220 - 47 - 557",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "24-12-2026",
+      "result": "600 - 61 - 579",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "25-12-2026",
+      "result": "479 - 00 - 235",
+      "isHoliday": false
+    },
+    {
+      "marketName": "RAJDHANI DAY",
+      "date": "26-12-2026",
+      "result": "237 - 29 - 270",
       "isHoliday": false
     }
   ]
